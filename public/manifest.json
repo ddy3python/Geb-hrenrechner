@@ -1,8 +1,10 @@
 {
-  "id": "gebuehrencheck-de-app",
-  "name": "GebührenCheck • PayPal & Kleinanzeigen Rechner",
+  "id": "./",
+  "name": "GebührenCheck • PayPal, Kleinanzeigen & eBay Rechner",
   "short_name": "GebührenCheck",
   "description": "Präziser Gebühren- & Reingewinn-Rechner für PayPal, Kleinanzeigen und eBay.de",
+  "lang": "de",
+  "dir": "ltr",
   "icons": [
     {
       "src": "./pwa-192x192.png",
@@ -34,6 +36,8 @@
   "background_color": "#0f172a",
   "theme_color": "#0f172a",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait",
+  "prefer_related_applications": false,
   "categories": ["finance", "utilities"]
 }
