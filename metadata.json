@@ -1,0 +1,6 @@
+{
+  "name": "PayPal Gebührenrechner Deutschland",
+  "description": "Präziser Gebührenrechner für PayPal, Kleinanzeigen Sicher Bezahlen und eBay Deutschland mit Vorwärts- und Rückwärts-Rechner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
