@@ -1,12 +1,12 @@
-const CACHE_NAME = 'gebuehrencheck-v2';
+const CACHE_NAME = 'gebuehrencheck-v3';
 const PRECACHE_ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.json',
-  '/pwa-192x192.png',
-  '/pwa-512x512.png',
-  '/favicon.ico',
-  '/apple-touch-icon.png'
+  './',
+  './index.html',
+  './manifest.json',
+  './pwa-192x192.png',
+  './pwa-512x512.png',
+  './favicon.ico',
+  './apple-touch-icon.png'
 ];
 
 // Install: precache core shell
@@ -63,7 +63,7 @@ self.addEventListener('fetch', (event) => {
       }).catch(() => {
         // For HTML navigation requests when offline, serve cached index.html
         if (event.request.mode === 'navigate') {
-          return caches.match('/index.html') || caches.match('/');
+          return caches.match('./index.html').then((r) => r || caches.match('./'));
         }
       });
     })
